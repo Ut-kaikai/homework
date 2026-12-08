@@ -26,8 +26,8 @@ int main() {
         v[0][i]=0;
     }
     //初期条件
-    double dx=0.2/n;   // 壁垂直方向の格子幅
-    double dy=0.05/m;   // 流れ方向の格子幅
+    double dx=0.02/n;   // 壁垂直方向の格子幅
+    double dy=0.5/m;   // 流れ方向の格子幅
     rep(1,j,m){
         rep(1,i,n-1){
             // u du/dy + v du/dx = nu d2u/dx2 を前進差分で流れ方向に進める
